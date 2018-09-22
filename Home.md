@@ -10,6 +10,9 @@ firewall-cmd --zone=public --list-all
 ### Add inbound service to an interface
 firewall-cmd --permanent --zone=public --add-service=ssh
 
+### Permit all IP services on an interface
+firewall-cmd --permanent --zone=internal --add-protocol=ip
+
 ### Remove inbound service from an interface
 firewall-cmd --permanent --zone=public --remove-service=ssh
 
