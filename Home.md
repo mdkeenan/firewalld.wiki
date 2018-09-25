@@ -1,5 +1,5 @@
 ### Display all zones
-firewall-cmd --get-zones
+`firewall-cmd --get-zones`
 
 ### Display active zones
 firewall-cmd --get-active-zones
